@@ -86,21 +86,29 @@ a {
   margin-top: 20px;
 }
 
+.hero-tagline {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 24px;
+  margin-bottom: 20px;
+  color: var(--cyan);
+}
+
 .hero-buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  margin-top: 30px;
+  margin-top: 20px;
 }
 
 .button {
   display: inline-block;
-  padding: 12px 22px;
+  padding: 15px 32px;
   border: 1px solid var(--cyan);
   text-decoration: none;
   font-size: 0.85rem;
   font-weight: bold;
-  transition: background 0.2s, color 0.2s;
+  transition: transform 0.2s ease, background 0.2s ease;
 }
 
 .button.primary {
@@ -108,36 +116,9 @@ a {
   color: var(--background);
 }
 
-.button.secondary {
-  color: var(--cyan);
-}
-
-.button:hover {
-  background: transparent;
-  color: var(--cyan);
-}
-
-.hero-tagline {
-  font-size: 1.25rem;
-  font-weight: 700;
-  margin-top: 24px;
-  margin-bottom: 20px;
-  color: #52d8eb;
-}
-
-.button.primary {
-  display: inline-block;
-  padding: 15px 32px;
-  background: #52d8eb;
-  color: #061426;
-  font-weight: bold;
-  text-decoration: none;
-  border-radius: 6px;
-  transition: transform 0.2s ease, background 0.2s ease;
-}
-
 .button.primary:hover {
   background: #80e7f5;
+  color: var(--background);
   transform: translateY(-2px);
 }
 
@@ -253,6 +234,18 @@ footer a {
 
   .hero h1 {
     font-size: 3.5rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.15rem;
+  }
+
+  .hero-buttons {
+    margin-top: 15px;
+  }
+
+  .button {
+    text-align: center;
   }
 
   footer {

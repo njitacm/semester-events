@@ -29,8 +29,8 @@ a {
 }
 
 .hero {
-  padding: 30px 8% 90px;
-  min-height: 620px;
+  padding: 30px 7% 90px;
+  min-height: 830px;
   border-bottom: 1px solid var(--border);
 }
 
@@ -42,21 +42,28 @@ a {
 }
 
 .logo {
-  color: var(--cyan);
-  font-weight: bold;
-  font-size: 1.1rem;
-  text-decoration: none;
-  letter-spacing: 0.08em;
+  display: inline-flex;
+  align-items: center;
 }
 
-.nav-event {
-  color: var(--muted);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
+.logo img {
+  width: 115px;
+  height: auto;
+  max-height: 55px;
+  object-fit: contain;
+}
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 40px;
+  max-width: 1600px;
+  margin: auto;
 }
 
 .hero-content {
-  max-width: 700px;
+  max-width: 750px;
 }
 
 .eyebrow,
@@ -68,7 +75,7 @@ a {
 }
 
 .hero h1 {
-  font-size: clamp(3.5rem, 10vw, 7rem);
+  font-size: clamp(3.5rem, 7vw, 7rem);
   line-height: 1.1;
   letter-spacing: -0.06em;
   margin: 20px 0;
@@ -84,6 +91,7 @@ a {
   color: var(--muted);
   max-width: 550px;
   margin-top: 20px;
+  font-size: 1.05rem;
 }
 
 .hero-tagline {
@@ -122,14 +130,31 @@ a {
   transform: translateY(-2px);
 }
 
+.hero-mascot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 500px;
+}
+
+.hero-mascot img {
+  display: block;
+  width: 100%;
+  max-width: 620px;
+  max-height: 550px;
+  height: auto;
+  object-fit: contain;
+}
+
 .section {
-  max-width: 1150px;
+  max-width: 1250px;
   margin: auto;
-  padding: 85px 30px;
+  padding: 100px 40px;
 }
 
 .section h2 {
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2.5rem, 5vw, 4rem);
   margin: 15px 0 35px;
   line-height: 1.2;
 }
@@ -141,7 +166,7 @@ a {
 }
 
 .detail-card {
-  padding: 25px;
+  padding: 30px;
   background: var(--surface);
   border: 1px solid var(--border);
 }
@@ -158,23 +183,23 @@ a {
   font-size: 1.2rem;
 }
 
-.about p:last-child {
-  max-width: 700px;
+.about {
+  max-width: 1250px;
+  padding-top: 70px;
+  padding-bottom: 120px;
+}
+
+.about h2 {
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  margin: 18px 0 35px;
+}
+
+.about p:not(.section-label) {
+  max-width: 950px;
   color: var(--muted);
-  line-height: 1.9;
-}
-
-.poster-section {
-  text-align: center;
-}
-
-.poster {
-  display: block;
-  width: 100%;
-  max-width: 450px;
-  height: auto;
-  margin: 30px auto 0;
-  border: 1px solid var(--border);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+  line-height: 2;
+  margin-bottom: 22px;
 }
 
 footer {
@@ -203,33 +228,41 @@ footer a {
   font-size: 0.8rem;
 }
 
-@media (max-width: 800px) {
-  .hero-prize {
-    position: static;
-    text-align: left;
-    margin-top: 50px;
-  }
-
+@media (max-width: 900px) {
   .hero {
-    padding: 25px 7% 70px;
+    min-height: auto;
   }
 
-  .navbar {
-    padding-bottom: 65px;
-  }
-
-  .challenge-grid {
+  .hero-layout {
     grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero-content {
+    max-width: 700px;
+  }
+
+  .hero-mascot {
+    min-height: 350px;
+  }
+
+  .hero-mascot img {
+    max-width: 450px;
+    max-height: 400px;
   }
 }
 
 @media (max-width: 550px) {
-  .details-grid {
-    grid-template-columns: 1fr;
+  .hero {
+    padding: 25px 7% 60px;
   }
 
-  .section {
-    padding: 65px 22px;
+  .navbar {
+    padding-bottom: 60px;
+  }
+
+  .logo img {
+    width: 100px;
   }
 
   .hero h1 {
@@ -238,6 +271,32 @@ footer a {
 
   .hero-tagline {
     font-size: 1.15rem;
+  }
+
+  .hero-mascot {
+    min-height: 250px;
+  }
+
+  .hero-mascot img {
+    max-width: 320px;
+    max-height: 300px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section {
+    padding: 65px 22px;
+  }
+
+  .about h2 {
+    font-size: 2.5rem;
+  }
+
+  .about p:not(.section-label) {
+    font-size: 1rem;
+    line-height: 1.85;
   }
 
   .hero-buttons {

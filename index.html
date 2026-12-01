@@ -138,6 +138,18 @@
       font-size: 0.75rem;
     }
 
+    .logo {
+      display: inline-flex;
+      align-items: center;
+    }
+      
+    .logo img {
+      width: 115px;
+      height: auto;
+      max-height: 55px;
+      object-fit: contain;
+    }
+
     @media (max-width: 600px) {
       header {
         padding: 25px 7%;
@@ -180,7 +192,10 @@
 <body>
 
   <header>
-    <a href="#" class="logo">NJIT ACM</a>
+    <a href="#" class="logo">
+      <span>NJIT ACM</span>
+      <img src="assests/logo.png" alt="NJIT ACM Logo">
+    </a>
     <span class="header-label">EVENTS</span>
   </header>
 

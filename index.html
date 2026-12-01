@@ -139,13 +139,9 @@
     }
 
     .logo {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 12px;
-      color: var(--cyan);
-      font-size: 1rem;
-      font-weight: bold;
-      letter-spacing: 0.15em;
+      text-decoration: none;
     }
     
     .logo img {
@@ -153,8 +149,6 @@
       width: 115px;
       height: 55px;
       object-fit: contain;
-      opacity: 1;
-      visibility: visible;
     }
 
     @media (max-width: 600px) {
@@ -199,17 +193,12 @@
 <body>
 
   <header>
-    <div style="display: flex; align-items: center; gap: 20px;">
-      <span>NJIT ACM</span>
-  
+    <a href="#" class="logo">
       <img
         src="https://njitacm.github.io/semester-events/events/load-bear/assests/logo.png"
-        width="115"
-        height="55"
-        style="border: 2px solid red; background: white;"
-        alt="TEST LOGO"
+        alt="NJIT ACM Logo"
       >
-    </div>
+    </a>
   
     <span class="header-label">EVENTS</span>
   </header>
